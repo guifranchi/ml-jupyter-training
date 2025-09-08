@@ -1,0 +1,15 @@
+# venv & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS cruft
+.DS_Store
+
+# Data
+data/
+ml/
+
